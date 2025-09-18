@@ -1,0 +1,267 @@
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+
+body{
+   background-color: hsl(227, 75%, 14%);
+   color:white;
+   font-family: 'Noto sans';
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+  
+}
+
+.container{
+    display: flex;
+}
+
+#menu {
+    display:flex ;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.container {
+    display: flex; 
+}
+
+h1.heading{
+    color:white;
+    margin:16px;
+}
+
+
+.btn{
+    padding:16px;
+    margin:10px;
+    border-radius: 150px;
+    background-color:hsl(226, 11%, 37%);
+    color:white;
+    border:none;
+  
+}
+.btn:hover{
+    color:hsl(226, 11%, 37%);
+    background-color:hsl(3, 57%, 43%);
+
+}
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+  }
+  
+  .switch input { 
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  input:checked + .slider {
+    background-color: hsl(3, 57%, 43%) ;;
+  }
+  
+  input:focus + .slider {
+    box-shadow:hsl(3, 57%, 43%) ;
+  }
+  
+  input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+  }
+  
+  /* Rounded sliders */
+  .slider.round {
+    border-radius: 34px;
+  }
+  
+  .slider.round:before {
+    border-radius: 50%;
+  }
+
+  .remove{
+    color:white;
+    background-color: hsl(225, 23%, 24%);
+    border-radius: 100px;
+    border: 1px solid white;
+    padding:12px;
+    margin:auto auto auto none;
+  }
+  .remove:hover{
+    background-color:hsl(3, 57%, 43%) ;
+    color:hsl(225, 23%, 24%) ;
+
+  }
+  .remove:active{
+    background-color:hsl(225, 23%, 24%) ;
+    color:white;
+    border: 1px solid hsl(3, 57%, 43%) ;
+
+  }
+
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap; /* allow cards to wrap to new rows */
+    gap: 20px; /* space between cards */
+    justify-content: center; /* center them horizontally */
+}
+
+.card {
+    background-color: hsl(225, 23%, 24%);
+    border-radius: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    height: auto;
+    width: 325px; /* fixed width so they align in columns */
+    box-sizing: border-box;
+}
+.card img{
+    border-radius:10%;
+    margin: 30px 5px;
+}
+
+p{
+   color:white;
+   text-align: left;
+   font-size: small;
+  
+  
+}
+
+.card-heading{
+    font-weight: bold;
+    font-size: larger;
+}
+/* Make image + text side-by-side */
+.card-content {
+    display: flex;
+    align-items: center; /* vertical alignment */
+    gap: 20px; /* space between image and text */
+    width: 100%;
+}
+
+/* Make remove button + switch horizontal with space between */
+.card-actions {
+    display: flex;
+    justify-content: space-between; /* push them apart */
+    align-items: center;
+    width: 100%; /* span full width of card */
+    margin-top: auto; /* push actions to bottom if content grows */
+}
+
+.brightness-bar{
+ width:70%;
+ background-color:hsl(225, 23%, 24%);
+ display: flex;
+ justify-content: space-between;
+ border-radius: 10px;
+ margin:15px 50px;
+
+}
+.mode{
+    border-radius:10%;
+    background-color:hsl(225, 23%, 24%);
+    padding:10px;
+    margin:5px;
+}
+
+.mode{
+    background-color: hsl(226, 11%, 37%);
+    border-radius: 10px;
+    border-style: none;
+}
+  
+
+/* Light mode */
+body.light-mode {
+    background-color: hsl(0, 0%, 93%); /* white */
+    color: hsl(227, 75%, 14%);          /* dark text */
+  }
+  
+  body.light-mode .card {
+    background-color: hsl(0, 0%, 95%);
+    color: hsl(227, 75%, 14%);
+  }
+  
+  body.light-mode .btn {
+    background-color:hsl(200, 60%, 99%);
+    color: hsl(227, 75%, 14%);
+  }
+  body.light-mode .btn:hover {
+    background-color:hsl(3, 77%, 44%);
+    color: white
+  }
+  body.light-mode .btn:active {
+   border:1px solid hsl(3, 77%, 44%);
+    color: hsl(226, 11%, 37%);
+    background-color:white;
+  }
+  body.light-mode span{
+    color:hsl(227, 75%, 14%);
+    
+  }
+  body.light-mode .brightness-bar{
+
+    background-color:hsl(200, 60%, 99%);
+  }
+  body.light-mode p {
+    color: hsl(226, 11%, 37%);
+  }
+  body.light-mode .mode{
+    background-color:hsl(217, 61%, 90%);
+  }
+  body.light-mode .mode:hover{
+    background-color:hsl(0, 0%, 78%);
+    border:1px solid hsl(3, 77%, 44%);
+  }
+ 
+  body.light-mode .remove{
+    color:hsl(226, 11%, 37%);
+   background-color: white;
+   border:1px solid hsl(226, 11%, 37%);
+
+ }
+ body.light-mode .remove:hover{
+    color:white;
+    background-color: hsl(3, 77%, 44%);
+ }
+
+ body.light-mode .remove:active{
+    background-color:white;
+    border:1px solid hsl(3, 77%, 44%);
+    color:hsl(226, 11%, 37%);
+ }
+
+ body.light-mode .heading{
+  color:hsl(227, 75%, 14%);  
+ }
